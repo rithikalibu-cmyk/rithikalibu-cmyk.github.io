@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rithika Libu | Data Science</title>
+<meta name="description" content="Portfolio of Rithika Libu, Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6ef;--ink:#17291f;--soft:#4d6155;--leaf:#2f6b47;--line:#c9d5c4;--sun:#f2c14e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#101c15;--ink:#e8efe4;--soft:#a9bbae;--leaf:#8fcf9f;--line:#2c4234;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+a{color:var(--leaf)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:22px;justify-content:flex-end;padding-top:20px}
+nav a{text-decoration:none;font-weight:600}
+header{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:80px}
+h1{font-size:clamp(3rem,9vw,6rem);font-weight:800;letter-spacing:-.03em;margin-bottom:20px}
+.lead{max-width:34rem;color:var(--soft);font-size:1.2rem}
+.btn{display:inline-block;margin-top:28px;padding:12px 24px;background:var(--sun);color:#17291f;font-weight:600;text-decoration:none;border-radius:99px}
+.photo{padding:18px;border-radius:200px 200px 16px 16px;background:repeating-linear-gradient(90deg,var(--line) 0 3px,transparent 3px 9px,var(--leaf) 9px 10px,transparent 10px 18px)}
+.photo img{display:block;width:100%;aspect-ratio:345/364;object-fit:cover;border-radius:180px 180px 8px 8px}
+section{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem}
+h3{font-size:1.25rem;margin-bottom:6px}
+.item+.item{margin-top:28px}
+.when{color:var(--soft);font-size:.95rem}
+ul{list-style:none}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills li{border:1px solid var(--line);border-radius:99px;padding:6px 16px}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--soft)}
+@media (max-width:720px){header,section{grid-template-columns:1fr}header{padding-top:32px}.photo{order:-1;max-width:300px}section{gap:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header>
+  <div>
+    <h1>Rithika Libu</h1>
+    <p class="lead">I’m a data science student at Amrita Vishwa Vidyapeetham, Coimbatore, from Kerala. I enjoy solving problems with data and machine learning, and I’m looking for a place to learn and contribute.</p>
+    <a class="btn" href="mailto:rithikalibu@gmail.com">Email me</a>
+  </div>
+  <div class="photo"><img src="photo.png" alt="Portrait of Rithika Libu"></div>
+</header>
+<main>
+<section id="projects">
+  <h2>Project</h2>
+  <div class="item">
+    <h3>A hybrid deep learning model for mental workload</h3>
+    <p class="when">October 2026</p>
+    <p>An end-to-end brain–computer interface system that estimates mental workload using a hybrid deep learning model.</p>
+    <!-- Add your code link: <p><a href="https://github.com/USERNAME/REPO">View the code</a></p> -->
+  </div>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="item">
+    <h3>Data Analysis Using Python, internship</h3>
+    <p class="when">AICTE, virtual, February to March 2026</p>
+  </div>
+</section>
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="skills"><li>Python</li><li>SQL</li><li>Machine learning</li><li>Data analytics</li><li>Tableau</li><li>MS Excel</li><li>DBMS</li><li>Mathematics</li><li>Problem solving</li></ul>
+</section>
+<section id="certificates">
+  <h2>Certifications and events</h2>
+  <ul>
+    <li>British Airways job simulation</li>
+    <li>Deloitte (Australia) job simulation</li>
+    <li>JPMorgan Chase &amp; Co. job simulation</li>
+    <li>Nitrostack 24-hour hackathon</li>
+  </ul>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <div>
+    <div class="item"><h3>Integrated MSc Data Science</h3><p class="when">Amrita Vishwa Vidyapeetham, Coimbatore, 2023 to 2028</p></div>
+    <div class="item"><h3>Senior secondary and secondary (CBSE)</h3><p class="when">Fatimagiri English School, completed 2023 and 2021</p></div>
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <div>
+    <p><a href="mailto:rithikalibu@gmail.com">rithikalibu@gmail.com</a></p>
+    <p>Outside data, I practise karate, read, listen to podcasts and watch films.</p>
+  </div>
+</section>
+</main>
+<footer>Rithika Libu, Nilambur, Kerala</footer>
+</div>
+</body>
+</html>
